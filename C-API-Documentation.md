@@ -1,5 +1,7 @@
-## Open / Flush and Close a Database
+## Open, Flush and Close a Database
 
+
+#### Create new database, append a simple text record, flush to disk
 ```c
 
 /* create a new database object */
