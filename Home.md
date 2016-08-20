@@ -1,1 +1,1 @@
-[C API](C-API-Documentation)
+# [C API Documentation](C-API-Documentation)
