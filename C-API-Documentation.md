@@ -50,7 +50,7 @@ value_test = logdb_find(db, key);
 cstr_free(key, true);
 
 key = cstr_new("testkey");
-value_test = logdb_find(db, key);
+value_test = logdb_find(db, key); /* will return reference to the in-memory mapping */
 
 /* second parameter NULL means we don't use a transaction */
 logdb_append(db, NULL, key, value);
@@ -61,5 +61,5 @@ logdb_flush(db);
 /* cleanup */
 logdb_free(db);
 cstr_free(key, true);
-cstr_free(value, true);
+cstr_free(value_test, true);
 ```
