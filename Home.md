@@ -1,1 +1,1 @@
-Welcome to the liblogdb wiki!
+[C API](C-API-Documentation)
